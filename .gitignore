@@ -1,0 +1,26 @@
+# Build outputs & signing keys
+build/
+dist/
+*.apk
+*.aab
+*.dex
+*.class
+*.zip
+*.keystore
+*.jks
+*.log
+
+# Local SDK / toolchain / IDE files
+.tools/
+.idea/
+.gradle/
+local.properties
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local agent workspace files (not part of public repo)
+.claude/
+AGENTS.md
+CLAUDE.md
+STATUS.md
